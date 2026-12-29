@@ -16,7 +16,6 @@ env
 Demo_IO_Images
 code.ipynb
 *.md
-LICENSE
 Procfile.txt
 NST_Code/content_data
 NST_Code/style_data

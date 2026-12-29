@@ -511,6 +511,7 @@
     <div class="container">
         <h1 class="display-4 fw-bold">STYLEFORGE AI</h1>
         <p class="lead" style="border-right: 2px solid rgba(255,255,255,0.75); white-space: nowrap; overflow: hidden; width: 0; animation: typing 3.5s steps(40, end) forwards, blink-caret .75s step-end infinite; margin: 0 auto; display: inline-block; text-align: left;">Arbitrary Neural Style Transfer with AdaIN</p>
+        <p class="mt-3 small" style="color: #cbd5e1; letter-spacing: 0.06em;">Built by <strong>Rohit Kailas Lande</strong></p>
     </div>
 </div>
 
@@ -656,7 +657,7 @@
                     </h2>
                     <div id="faqOne" class="accordion-collapse collapse" aria-labelledby="faqHeadingOne" data-bs-parent="#faqAccordion">
                         <div class="accordion-body">
-                            It uses a frozen, pretrained normalized VGG-19 encoder to extract content and style features, aligns their channel-wise mean and standard deviation using Adaptive Instance Normalization (Huang &amp; Belongie, ICCV 2017), and reconstructs the stylized image with a trained decoder network.
+                            It uses a frozen, normalized VGG-19 encoder to extract content and style features, aligns their channel-wise mean and standard deviation using Adaptive Instance Normalization (AdaIN), and reconstructs the stylized image with a trained decoder network.
                         </div>
                     </div>
                 </div>
@@ -699,12 +700,12 @@
                 <div class="accordion-item">
                     <h2 class="accordion-header" id="faqHeadingFive">
                         <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqFive" aria-expanded="false" aria-controls="faqFive">
-                            5. Where is the source code and research credit?
+                            5. Where can I find the source code?
                         </button>
                     </h2>
                     <div id="faqFive" class="accordion-collapse collapse" aria-labelledby="faqHeadingFive" data-bs-parent="#faqAccordion">
                         <div class="accordion-body">
-                            Source code is maintained by Rohit Kailas Lande on <a href="https://github.com/Rohhitfx/neural-style-transfer" target="_blank" rel="noopener noreferrer" class="text-info">GitHub</a> under the MIT License. AdaIN architecture credits go to Xun Huang and Serge Belongie (ICCV 2017) and the pretrained normalized VGG-19 weights.
+                            This project is built and maintained by <strong>Rohit Kailas Lande</strong>. Explore the full source code on <a href="https://github.com/Rohhitfx/neural-style-transfer" target="_blank" rel="noopener noreferrer" class="text-info">GitHub</a>.
                         </div>
                     </div>
                 </div>
@@ -719,7 +720,7 @@
             <div class="col-lg-4 col-md-6">
                 <h5><i class="fas fa-brain me-2"></i>StyleForge AI</h5>
                 <p class="mb-3">Arbitrary Neural Style Transfer powered by Adaptive Instance Normalization (AdaIN), PyTorch, and Flask.</p>
-                <p class="small text-muted">Maintained by <strong>Rohit Kailas Lande</strong>.</p>
+                <p class="small text-muted">Built by <strong>Rohit Kailas Lande</strong>.</p>
             </div>
             <div class="col-lg-3 col-md-6">
                 <h5>Quick Links</h5>
@@ -745,7 +746,7 @@
         </div>
         <hr class="my-4" style="border-color: rgba(255,255,255,0.1);">
         <div class="text-center text-muted small">
-            &copy; 2026 Rohit Kailas Lande &middot; MIT License &middot; Credits: AdaIN (Huang &amp; Belongie, ICCV 2017) &amp; pretrained VGG-19 weights
+            &copy; 2026 Rohit Kailas Lande. All rights reserved.
         </div>
     </div>
 </footer>

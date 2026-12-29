@@ -5,9 +5,9 @@
 [![Flask](https://img.shields.io/badge/Flask-3.1.2-000000?logo=flask&logoColor=white)](https://flask.palletsprojects.com/)
 [![Docker](https://img.shields.io/badge/Docker-Enabled-2496ED?logo=docker&logoColor=white)](Dockerfile)
 [![Railway](https://img.shields.io/badge/Deployed%20on-Railway-0B0D0E?logo=railway&logoColor=white)](https://neural-style-transfer-production.up.railway.app)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 > **Live App:** [https://neural-style-transfer-production.up.railway.app](https://neural-style-transfer-production.up.railway.app)
+> **Built by:** [Rohit Kailas Lande](https://github.com/Rohhitfx)
 
 An end-to-end **Arbitrary Neural Style Transfer** web application powered by **Adaptive Instance Normalization (AdaIN)**, **PyTorch**, and **Flask**. Upload any content photo and any artistic style reference, tune the **Style Strength (α)** slider, and generate a stylized result in seconds on CPU — no per-style retraining required.
 
@@ -46,7 +46,7 @@ flowchart LR
 
 ## 🧠 How AdaIN Style Transfer Works
 
-This app implements the **Adaptive Instance Normalization (AdaIN)** architecture introduced by Huang & Belongie (ICCV 2017):
+This app implements the **Adaptive Instance Normalization (AdaIN)** architecture:
 
 1. **Encoder (`VGGEncoder`):** Uses a frozen, pretrained normalized **VGG-19** network truncated at `relu4_1` to extract spatial feature maps for both the content image $c$ and the style image $s$.
 2. **Feature Alignment (`adaptive_instance_normalization`):** Shifts and scales the normalized content features to match the channel-wise mean $\mu(s)$ and standard deviation $\sigma(s)$ of the style features:
@@ -102,7 +102,6 @@ neural-style-transfer/
 ├── .env.example
 ├── .gitignore
 ├── Dockerfile
-├── LICENSE
 ├── Procfile.txt
 ├── README.md
 ├── requirements.txt
@@ -184,19 +183,11 @@ Open [http://localhost:5000](http://localhost:5000) in your browser.
 
 ---
 
-## 🙏 Credits & References
-
-- **AdaIN Paper:** Xun Huang and Serge Belongie, *"Arbitrary Style Transfer in Real-time with Adaptive Instance Normalization"*, ICCV 2017 ([arXiv:1703.06868](https://arxiv.org/abs/1703.06868)).
-- **Pretrained Weights:** Normalized VGG-19 encoder weights (`vgg_normalised.pth`) from the official AdaIN release.
-- **Original Training/Model Foundation:** Retains attribution to the original AdaIN PyTorch implementation and pretrained VGG-19 feature extractor.
-
----
-
-## 👤 Author & License
+## 👤 Author
 
 - **Author:** Rohit Kailas Lande
 - **GitHub:** [@Rohhitfx](https://github.com/Rohhitfx)
 - **Email:** [rohhitlandefx@gmail.com](mailto:rohhitlandefx@gmail.com)
 - **LinkedIn:** [Rohit Lande](https://www.linkedin.com/in/rohit-lande-46b979456/)
 
-Licensed under the [MIT License](LICENSE) © 2026 Rohit Kailas Lande.
+&copy; 2026 Rohit Kailas Lande. All rights reserved.
