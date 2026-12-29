@@ -1,0 +1,40 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Railway CLI local state
+.railway/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python bytecode & caches
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# OS & editor files
+.DS_Store
+**/.DS_Store
+Thumbs.db
+.vscode/
+**/.vscode/
+
+# Runtime user uploads (keep folder tracked via .gitkeep if needed)
+NST_Code/static/uploads/*
+!NST_Code/static/uploads/.gitkeep
+
+# Training datasets
+NST_Code/content_data/
+NST_Code/style_data/
+
+# Training sample outputs & optimizer checkpoints (DO NOT ignore decoder_final.pth or vgg_normalised.pth)
+NST_Code/experiment/*/sample_iter_*.png
+NST_Code/experiment/*/output_*.png
+NST_Code/experiment/*/optimizer_*.pth
